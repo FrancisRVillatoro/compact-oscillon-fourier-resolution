@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this repository as below."
+type: software
+title: "Code and data for the article A dwell-time criterion for the temporal Fourier resolution of compact oscillons with moving boundaries"
+authors:
+  - family-names: Villatoro
+    given-names: Francisco R.
+    affiliation: "Escuela de Ingenierías Industriales, Universidad de Málaga"
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+version: "1.0"
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/FrancisRVillatoro/compact-oscillon-fourier-resolution"
+abstract: "Python programs and numerical tables that reproduce every figure, table and quoted number of the article on the temporal Fourier resolution of the exact compact oscillons of the signum-Gordon equation with moving boundaries: exact fields, errors of the temporal Fourier series truncated after N harmonics, dwell times, energies and their numerical controls."
+keywords:
+  - signum-Gordon equation
+  - compact oscillons
+  - harmonic balance
+  - Fourier truncation
+  - moving boundaries
+  - Doppler effect
+  - Gibbs phenomenon
